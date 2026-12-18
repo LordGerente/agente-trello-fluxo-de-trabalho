@@ -1,0 +1,6 @@
+google-adk
+py-trello
+python-dotenv
+
+
+
